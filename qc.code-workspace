@@ -1,0 +1,55 @@
+{
+    "folders": [
+        {
+            "name": "Project",
+            "path": "d:\\QC\\1A_Live\\20260528 Vector AI Harvester"
+        }
+    ],
+    "settings": {
+        "python.autoComplete.extraPaths": [
+            "d:\\QC\\Library"
+        ],
+        "python.analysis.extraPaths": [
+            "d:\\QC\\Library"
+        ],
+        "files.autoSave": "afterDelay",
+        "files.exclude": {
+            "**.vscode": true,
+            "**.idea": true,
+            "config.json": true,
+            "qc.code-workspace": true,
+            "bin": true,
+            "obj": true,
+            "backtests": true,
+            "live": true,
+            "optimizations": true,
+            "storage": true,
+            "report": true,
+            "__pycache__": true,
+            ".ipynb_checkpoints": true,
+            ".idea": true,
+            ".vscode": true
+        },
+        "files.watcherExclude": {
+            "bin/**": true,
+            "obj/**": true,
+            "backtests/**": true,
+            "live/**": true,
+            "optimizations/**": true,
+            "storage/**": true,
+            "report/**": true,
+            "__pycache__/**": true,
+            ".ipynb_checkpoints/**": true,
+            ".idea/**": true,
+            ".vscode/**": true
+        },
+        "files.readonlyInclude": {
+            "**/*.py": false,
+            "**/*.cs": false,
+            "**/*.ipynb": false,
+            "d:/QC/1A_Live/20260528 Vector AI Harvester/**/*.py": false,
+            "d:/QC/1A_Live/20260528 Vector AI Harvester/**/*.cs": false,
+            "d:/QC/1A_Live/20260528 Vector AI Harvester/**/*.ipynb": false
+        }
+    }
+}
